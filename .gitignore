@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+# per-user trading state written by the skills
+trader/
